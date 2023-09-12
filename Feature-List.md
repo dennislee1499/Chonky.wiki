@@ -5,7 +5,7 @@
 ## 2. User Auth (2 days)
 
 - Users can sign up, sign in, sign out
-- Users can use a demo account to access the website without signing up 
+- Users can create and use a demo account to access the website without signing up 
 - Users must be logged in to access different features of the website 
 
 ## 3. Product Listings (2 days)
@@ -18,16 +18,16 @@
 
 ## 5. Shopping Cart (2 days)
 
-- Users can add and remove items from cart 
-- Users can change the quantity of items in the cart 
+- Users can add and delete items from cart 
+- Users can update the quantity of items in the cart 
 - Upon purchase, cart will empty 
 
 ## 6. Reviews and Ratings (2 days)
 
 - Users can write reviews on products 
-- Users can edit/remove reviews 
+- Users can edit/delete reviews 
 - Users can rate a product 
-- Users can edit/remove ratings
+- Users can edit/delete ratings
 
 ## 7. Ask a question (2 days)
 
