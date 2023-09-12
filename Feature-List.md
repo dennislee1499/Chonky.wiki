@@ -1,5 +1,7 @@
 # Feature List 
 
+Chonky, a clone of Chewy, is an e-commerce website that will offer a variety of pet products
+
 ## 1. Hosting on Render (0.5 day)
 
 ## 2. User Auth (2 days)
