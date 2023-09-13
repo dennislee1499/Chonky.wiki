@@ -21,16 +21,19 @@
 
 ## `products`
 
-| column name | data type | details                   |
-|-------------|-----------|---------------------------|
-| `id`          | bigint    | not null, primary key     |
-| `name`        | string    | not null, indexed, unique |
-| `category`    | string    | not null                  |
-| `price`       | float     | not null                  |
-| `rating`      | float     | not null                  |
-| `details`     | string    | not null                  |
-| `created_at`  | datetime  | not null                  |
-| `updated_at`  | datetime  | not null                  |
+| column name    | data type | details                   |
+|----------------|-----------|---------------------------|
+| `id`             | bigint    | not null, primary key     |
+| `name`           | string    | not null, indexed, unique |
+| `category`       | string    | not null                  |
+| `price`          | float     | not null                  |
+| `rating`         | float     | not null                  |
+| `details`        | string    | not null                  |
+| `color_options`  | string    | not null                  |
+| `flavor_options` | string    | not null                  |
+| `size_options`   | string    | not null                  |
+| `created_at`     | datetime  | not null                  |
+| `updated_at`     | datetime  | not null                  |
 
 
 - `has_many :reviews`
