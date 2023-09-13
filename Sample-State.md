@@ -28,8 +28,7 @@
         email: "jayson@gmail.com",
       }
     },
-  },
-  products: {
+   products: {
       1: {
         id: 1,
         name: "Instinct RawBoost",
@@ -53,12 +52,14 @@
         colorOptions: ""
       },
    },
-  cart_items: {
+  cartItems: {
      id: 1,
      userId: 1,
      productId: 2,
      quantity: 3
    },
+  },
+  
   ui: {
     loading: true/false,
     modal: true/false
