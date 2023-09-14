@@ -1,4 +1,16 @@
-- `/`
-> - `Splash`
-- `/login`
-> - `SessionForm`
+* ```/```
+   * ```Splash```
+* ```/login```
+   * ```SessionForm```
+* ```/signup```
+   * ```SessionForm```
+* ```/products```
+   * ```ProductIndex```
+* ```/products/:productId```
+   * ```ProductShow```
+* ```/cart_items```
+   * ```CartItemsIndex```
+* ```/reviews/new```
+   * ```ReviewForm```
+* ```/reviews/:reviewId/edit```
+   * ```ReviewForm```
