@@ -1,2 +1,4 @@
-> - `/`
+- `/`
 > - `Splash`
+- `/login`
+> `SessionForm`
